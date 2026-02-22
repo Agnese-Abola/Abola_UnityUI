@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SliderSizeHandler : MonoBehaviour
 {
-    [SerializeField] private RectTransform target;
+    public RectTransform target;
 
     private Vector3 originalScale;
 
