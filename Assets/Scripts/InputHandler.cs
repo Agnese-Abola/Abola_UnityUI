@@ -8,13 +8,7 @@ public class InputHandler : MonoBehaviour
 
     public TMP_Text outputText;
 
-    private void Start()
-    {
-        nameField.onSubmit.AddListener(OutputNameAndAge);
-        yearField.onSubmit.AddListener(OutputNameAndAge);
-    }
-
-    private void OutputNameAndAge(string value)
+    public void OutputNameAndAge()
     {
         string name = nameField.text;
         if (!int.TryParse(yearField.text, out int year))
